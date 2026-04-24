@@ -4,12 +4,14 @@ __pycache__/
 .env
 venv/
 .venv/
+uploads/
+~$*
 
+# Sab audio ignore karo except specific files
 data/All_Audio/*.mp3
-data/All_Audio/*.wav  
+data/All_Audio/*.wav
 
-
-
+# ✅ Ye specific files KEEP karni hain
 !data/All_Audio/s2001.mp3
 !data/All_Audio/s2010.mp3
 !data/All_Audio/s2005.mp3
@@ -70,7 +72,6 @@ data/All_Audio/*.wav
 !data/All_Audio/s0014.mp3
 !data/All_Audio/s0028.mp3
 !data/All_Audio/s0042.mp3
-!data/All_Audio/s2051.mp3
 !data/All_Audio/s0054.mp3
 !data/All_Audio/s0050.mp3
 !data/All_Audio/s0017.mp3
