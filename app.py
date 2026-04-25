@@ -8,6 +8,11 @@ from utils.alignment import processor
 
 app = FastAPI(title="Tajweed AI Backend")
 
+# ✅ Home route (IMPORTANT FIX)
+@app.get("/")
+def home():
+    return {"message": "Tajweed AI Backend is running successfully 🚀"}
+
 # Load Metadata
 df = pd.read_excel("data/metadata new.xlsm", engine="openpyxl")
 df.columns = df.columns.str.lower()
