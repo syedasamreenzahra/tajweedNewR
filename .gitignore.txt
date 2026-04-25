@@ -6,7 +6,7 @@ venv/
 .venv/
 uploads/
 ~$*
-
+*.zip
 # Sab audio ignore karo except specific files
 data/All_Audio/*.mp3
 data/All_Audio/*.wav
