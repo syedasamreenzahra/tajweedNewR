@@ -1,13 +1,13 @@
 fastapi
 uvicorn
 torch
+torchaudio
 transformers
 librosa
 soundfile
 pydub
 numpy
 pandas
-scikit-learn
 python-multipart
 openpyxl
 pyctcdecode

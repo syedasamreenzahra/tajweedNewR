@@ -1,10 +1,11 @@
-FROM python:3.11-slim
+FROM python:3.10-slim
 
 RUN apt-get update && apt-get install -y \
     espeak \
     espeak-ng \
     libespeak-ng-dev \
     ffmpeg \
+    libsndfile1 \
     && rm -rf /var/lib/apt/lists/*
 
 RUN ln -sf /usr/bin/espeak-ng /usr/bin/espeak
@@ -15,6 +16,8 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
+
+RUN mkdir -p uploads
 
 EXPOSE 7860
 
