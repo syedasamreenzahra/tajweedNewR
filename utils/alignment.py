@@ -20,7 +20,6 @@ if platform.system() == "Windows":
     os.environ["PHONEMIZER_ESPEAK_DATA"] = os.path.join(ESPEAK_PATH, "espeak-ng-data")
     os.environ["ESPEAK_DATA_PATH"] = ESPEAK_PATH
 else:
-    # Linux - HuggingFace
     os.environ["PHONEMIZER_ESPEAK_PATH"] = "/usr/bin"
     os.environ["PHONEMIZER_ESPEAK_LIBRARY"] = "/usr/lib/x86_64-linux-gnu/libespeak-ng.so.1"
 

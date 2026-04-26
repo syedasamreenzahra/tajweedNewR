@@ -8,7 +8,6 @@ from utils.alignment import processor
 
 app = FastAPI(title="Tajweed AI Backend")
 
-# ✅ Home route (IMPORTANT FIX)
 @app.get("/")
 def home():
     return {"message": "Tajweed AI Backend is running successfully 🚀"}
@@ -30,19 +29,16 @@ async def analyze_tajweed(
         shutil.copyfileobj(file.file, buffer)
 
     try:
-        # Metadata lookup
         res = df[df["id"] == word_id.strip()]
         if res.empty:
             raise HTTPException(status_code=404, detail=f"Word ID '{word_id}' not found")
 
         row = res.iloc[0]
 
-        # Main AI analysis
         accuracy, expected, detected, fb_phoneme, fb_rule = get_tajweed_analysis(
             temp_path, row, processor
         )
 
-        # Status
         status_text = "MUMTAZ" if accuracy >= 80 else "Do More Practise"
 
         return {

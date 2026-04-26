@@ -14,6 +14,3 @@ pyctcdecode
 phonemizer
 sentencepiece
 protobuf
-fastdtw
-scipy
-accelerate
