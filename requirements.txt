@@ -13,4 +13,6 @@ openpyxl
 pyctcdecode
 phonemizer
 sentencepiece
-protobuf
+protobuf\
+fastdtw
+scipy

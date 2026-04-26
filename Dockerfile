@@ -9,6 +9,8 @@ RUN apt-get update && apt-get install -y \
     && rm -rf /var/lib/apt/lists/*
 
 RUN ln -sf /usr/bin/espeak-ng /usr/bin/espeak
+ENV PHONEMIZER_ESPEAK_PATH=/usr/bin
+ENV PHONEMIZER_ESPEAK_LIBRARY=/usr/lib/x86_64-linux-gnu/libespeak-ng.so.1
 
 WORKDIR /app
 
